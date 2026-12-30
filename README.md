@@ -16,6 +16,10 @@ Create and type-check the production build with:
 npm run build
 ```
 
+For GoDaddy Node.js Hosting, set the build command to `npm run build` and the
+start command to `npm start`. The production server serves the generated `dist`
+folder on the port provided by the hosting platform.
+
 ## Page content
 
 - The **Trusted by Publishers & Authors** section combines publisher and organization logos with
