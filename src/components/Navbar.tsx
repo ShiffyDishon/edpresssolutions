@@ -27,10 +27,11 @@ export default function Navbar() {
     <header className={`site-header${isScrolled ? " is-scrolled" : ""}`}>
       <nav className="nav-shell container" aria-label="Main navigation">
         <a className="wordmark" href="#home" onClick={closeMenu} aria-label="E.D. Press Solutions, home">
-          <span className="wordmark-copy">
-            <span className="wordmark-name"><span>E.D.</span> Press Solutions</span>
-            <span className="wordmark-caption">EDITORIAL · DESIGN · LAYOUT · PRESS/EPUB</span>
-          </span>
+          <img
+            className="header-logo"
+            src="/images/estie-dishon-full-logo.png"
+            alt="E.D. Press Solutions — Editorial, Design, Layout, Press/EPUB"
+          />
         </a>
 
         <button
