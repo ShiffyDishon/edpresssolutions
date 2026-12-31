@@ -199,7 +199,7 @@ export default function Contact() {
 
         <div className="contact-form-wrap">
           <form className="contact-form" onSubmit={handleSubmit}>
-            {/* <div className="form-heading"><span>01 — 08</span><span>PROJECT INQUIRY</span></div> */}
+            <div className="form-heading"><span>Let's Discuss Your Next Project</span></div>
             <div className="form-grid">
               <label>
                 Full name <span aria-hidden="true">*</span>

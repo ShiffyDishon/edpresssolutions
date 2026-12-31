@@ -4,11 +4,9 @@ type ClientOrganization = {
 };
 
 const clientOrganizations: ClientOrganization[] = [
-  { imagePath: "/images/client-logos/client-01.png" },
   { imagePath: "/images/client-logos/client-02.png", organizationName: "Steinsaltz Center" },
   { imagePath: "/images/client-logos/client-03.png", organizationName: "Maggid" },
-  { imagePath: "/images/client-logos/client-04.png" },
-  { imagePath: "/images/client-logos/client-05.png", organizationName: "Menorah" },
+  { imagePath: "/images/client-logos/client-04.png" , organizationName: "Koren Publishers"},
   { imagePath: "/images/client-logos/client-06.png" },
   {
     imagePath: "/images/client-logos/client-07.png",
@@ -20,9 +18,8 @@ const clientOrganizations: ClientOrganization[] = [
   { imagePath: "/images/client-logos/client-11.png" },
   { imagePath: "/images/client-logos/client-12.png" },
   { imagePath: "/images/client-logos/client-13.png" },
-  { imagePath: "/images/client-logos/client-14.png" },
+  { imagePath: "/images/client-logos/client-14.png", organizationName: "Yeshivat Sha'alvim" },
   { imagePath: "/images/client-logos/client-15.png", organizationName: "Aish HaTorah" },
-  { imagePath: "/images/client-logos/client-16.png" },
   { imagePath: "/images/client-logos/client-17.png", organizationName: "Feldheim" },
 ];
 
