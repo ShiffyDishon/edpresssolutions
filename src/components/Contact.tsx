@@ -259,6 +259,7 @@ export default function Contact() {
                       onChange={(e) => setPhonePrefix(e.target.value)}
                       className="w-24 shrink-0 rounded-md border border-[#ABA99F]/80 bg-[#efeee9] px-2 py-2.5 text-sm text-[#163B4C] outline-none transition focus:border-[#163B4C] focus:bg-[#FAF9F5]"
                     >
+                      <option value=""></option>
                       <option value="+972">IL +972</option>
                       <option value="+1">US +1</option>
                       <option value="+44">UK +44</option>
