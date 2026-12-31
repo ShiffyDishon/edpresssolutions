@@ -85,7 +85,7 @@ export default function Portfolio() {
     <section className="portfolio-section section-pad" id="portfolio">
       <div className="container">
         <div className="section-heading portfolio-heading">
-          <div className="section-index">05 <span> / SELECTED WORK</span></div>
+          <div className="section-index">06 <span> / SELECTED WORK</span></div>
           <div>
             <p className="eyebrow">A THOUGHTFUL APPROACH TO EVERY PAGE</p>
             <h2>Attention to <em>every detail.</em></h2>

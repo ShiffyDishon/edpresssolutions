@@ -26,7 +26,7 @@ export default function WhyChooseUs() {
     <section className="why-section section-pad">
       <div className="container">
         <div className="why-heading">
-          <div className="section-index">03 <span> / APPROACH</span></div>
+          <div className="section-index">04 <span> / APPROACH</span></div>
           <div>
             <p className="eyebrow">THE PERSON BEHIND THE PROCESS</p>
             <h2>Professional precision.<br /><em>Personal attention.</em></h2>

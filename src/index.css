@@ -42,7 +42,7 @@ button { color: inherit; }
   font-size: 10px; font-weight: 600; letter-spacing: .16em;
 }
 .eyebrow { color: var(--stone); margin: 0 0 22px; }
-.section-index { color: var(--stone); white-space: nowrap; padding-top: 5px; }
+.section-index { color: var(--stone); white-space: nowrap; }
 .section-index span { color: var(--muted); font-weight: 400; }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2 { font-family: var(--sans); font-weight: 600; letter-spacing: -.035em; }
@@ -157,7 +157,8 @@ h1 em, h2 em { color: var(--ink); font-weight: 500; }
 
 /* Services */
 .services-section { background: var(--paper); }
-.section-heading { display: grid; grid-template-columns: 130px 1fr 240px; column-gap: 55px; align-items: end; margin-bottom: 50px; }
+.section-heading { display: grid; grid-template-columns: 130px 1fr 240px; column-gap: 55px; align-items: start; margin-bottom: 50px; }
+.section-heading > .heading-aside { align-self: end; }
 .section-heading .eyebrow { margin-bottom: 14px; }
 .section-heading h2 { margin: 0; }
 .heading-aside { max-width: 240px; color: var(--muted); font-size: 12px; line-height: 1.8; margin: 0 0 6px; }

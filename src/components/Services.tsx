@@ -51,7 +51,7 @@ export default function Services() {
     <section className="services-section section-pad" id="services">
       <div className="container">
         <div className="section-heading">
-          <div className="section-index">02 <span> / SERVICES</span></div>
+          <div className="section-index">03 <span> / SERVICES</span></div>
           <div>
             <p className="eyebrow">WHAT I BRING TO THE PAGE</p>
             <h2>Specialized publishing <em>services.</em></h2>

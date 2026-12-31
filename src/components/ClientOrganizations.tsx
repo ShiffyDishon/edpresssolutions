@@ -32,7 +32,7 @@ export default function ClientOrganizations() {
     >
       <div className="container">
         <div className="clients-heading">
-          <div className="section-index"> / CLIENTS &amp; PARTNERS</div>
+          <div className="section-index">02 <span> / CLIENTS</span></div>
           <div>
             <p className="eyebrow">LONGSTANDING COLLABORATIONS</p>
             <h2 id="clients-title">Trusted by Publishers &amp; Authors</h2>

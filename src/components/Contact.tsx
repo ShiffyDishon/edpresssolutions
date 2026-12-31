@@ -8,7 +8,7 @@
 //     <section className="contact-section section-pad" id="contact">
 //       <div className="container contact-layout">
 //         <div className="contact-copy">
-//           <div className="section-index">07 <span> / GET IN TOUCH</span></div>
+//           <div className="section-index">08 <span> / GET IN TOUCH</span></div>
 //           <p className="eyebrow">A GOOD PLACE TO BEGIN</p>
 //           <h2>Let’s bring your manuscript <em>to life.</em></h2>
 //           <p className="contact-lede">
@@ -165,7 +165,7 @@ export default function Contact() {
     <section className="contact-section section-pad" id="contact">
       <div className="container contact-layout">
         <div className="contact-copy">
-          <div className="section-index">07 <span> / GET IN TOUCH</span></div>
+          <div className="section-index">08 <span> / GET IN TOUCH</span></div>
           <p className="eyebrow">A GOOD PLACE TO BEGIN</p>
           <h2>Let’s bring your manuscript <em>to life.</em></h2>
           <p className="contact-lede">

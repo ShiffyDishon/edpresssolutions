@@ -23,7 +23,7 @@ export default function Experience() {
           <span className="visual-caption">TOOLS CHANGE. CARE DOESN'T.</span>
         </div>
         <div className="experience-copy">
-          <div className="section-index">04 <span> / EXPERIENCE</span></div>
+          <div className="section-index">05 <span> / EXPERIENCE</span></div>
           <p className="eyebrow">THIRTY YEARS OF GETTING BOOKS READY FOR THE WORLD</p>
           <h2>A lifetime in <em>the making.</em></h2>
           <p>

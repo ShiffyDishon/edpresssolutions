@@ -30,7 +30,7 @@ export default function Testimonial() {
     <section className="testimonial-section section-pad" id="testimonials" aria-labelledby="testimonials-title">
       <div className="container">
         <div className="testimonial-heading">
-          <div className="section-index">06 <span> / KIND WORDS</span></div>
+          <div className="section-index">07 <span> / KIND WORDS</span></div>
           <div>
             <p className="eyebrow">RECOMMENDATIONS FROM CLIENTS</p>
             <h2 id="testimonials-title">Words from <em>collaborators.</em></h2>
