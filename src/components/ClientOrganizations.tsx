@@ -6,7 +6,7 @@ type ClientOrganization = {
 const clientOrganizations: ClientOrganization[] = [
   { imagePath: "/images/client-logos/client-02.png", organizationName: "Steinsaltz Center" },
   { imagePath: "/images/client-logos/client-03.png", organizationName: "Maggid" },
-  { imagePath: "/images/client-logos/client-04.png" , organizationName: "Koren Publishers"},
+  { imagePath: "/images/client-logos/client-04.png", organizationName: "Koren Publishers" },
   { imagePath: "/images/client-logos/client-06.png" },
   {
     imagePath: "/images/client-logos/client-07.png",
@@ -33,7 +33,7 @@ export default function ClientOrganizations() {
       <div className="container">
         <div className="clients-heading">
           <div className="section-index">02 <span> / CLIENTS</span></div>
-          <div>
+          <div className="clients-heading-copy">
             <p className="eyebrow">LONGSTANDING COLLABORATIONS</p>
             <h2 id="clients-title">Trusted by Publishers &amp; Authors</h2>
             <p className="clients-subtitle">
