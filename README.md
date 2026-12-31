@@ -16,9 +16,15 @@ Create and type-check the production build with:
 npm run build
 ```
 
-For GoDaddy Node.js Hosting, set the build command to `npm run build` and the
-start command to `npm start`. The production server serves the generated `dist`
-folder on the port provided by the hosting platform.
+## Deploy to GitHub Pages
+
+The workflow in `.github/workflows/deploy.yml` builds and deploys the site to GitHub Pages
+whenever changes are pushed to `main`. In the repository's **Settings > Pages**, choose
+**GitHub Actions** as the build and deployment source.
+
+The custom domain `edpresssolutions.com` is configured in `public/CNAME`. Keep the domain
+registered at GoDaddy and configure its DNS there with GitHub Pages' required records. Preserve
+existing MX and TXT records used by email.
 
 ## Page content
 
