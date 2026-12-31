@@ -121,9 +121,8 @@ export default function Contact() {
         method: "POST",
         headers: {
           Accept: "application/json",
-          "Content-Type": "application/json",
         },
-        body: JSON.stringify({
+        body: new URLSearchParams({
           ...inquiryFields,
           phone: phone.trim() ? `${phoneCountryCode} ${phone.trim()}` : "",
           preferredContactTimes: preferredContactTimes.length
@@ -155,7 +154,9 @@ export default function Contact() {
       setSubmission({
         state: "error",
         message:
-          error instanceof Error
+          error instanceof TypeError
+            ? "Could not connect to the email service. Please try again or email directly."
+            : error instanceof Error
             ? error.message
             : "Your inquiry could not be sent. Please try again or email directly.",
       });
