@@ -51,6 +51,7 @@ export const portfolioProjects: PortfolioProject[] = [
     title: "Jamie Geller cookbook",
     publisher: "Feldheim Publishers",
     category: "cover-and-interior",
+    coverImage: "/images/portfolio/jamie-geller-cookbook-cover.jpg",
     interiorImages: [image("jamie-geller-cookbook")],
     description: "Typesetting, converted from English to Hebrew.",
   },
