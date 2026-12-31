@@ -34,10 +34,9 @@ existing MX and TXT records used by email.
   galleries. Project details and the two category values are maintained in
   `src/data/portfolioProjects.ts`; the full older portfolio PDF remains linked from the section.
 - **Client recommendations** are maintained in `src/components/Testimonial.tsx`.
-- The contact form sends inquiries to `estie@edpresssolutions.com` through FormSubmit's free AJAX
-  endpoint using the recipient-specific hash. FormSubmit may send a one-time activation email to
-  the recipient before the first inquiry is delivered. The service receives the form fields;
-  visitors are asked not to send confidential manuscript material.
+- The contact form is embedded from Google Forms in `src/components/Contact.tsx`. Keep the form
+  published for public responses and configure response notifications from its owner account.
+  Visitors are asked not to send confidential manuscript material.
 
 ## Updating content
 

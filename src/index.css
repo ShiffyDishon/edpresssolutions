@@ -36,7 +36,7 @@ button { color: inherit; }
   color: white; background: var(--ink); transform: translateY(-150%);
 }
 .skip-link:focus { transform: translateY(0); }
-.eyebrow, .section-index, .wordmark-caption, .hero-bottom, .card-number, .form-heading,
+.eyebrow, .section-index, .wordmark-caption, .hero-bottom, .card-number,
 .footer-label, .visual-caption, .visual-topline, .page-kicker, .page-number,
 .portfolio-caption > div > span, .portfolio-id, .sample-placeholder-label, .contact-email > div > span {
   font-size: 9px; font-weight: 600; letter-spacing: .16em;
@@ -417,36 +417,10 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .contact-socials small { color: #9b9587; font-size: 7px; font-weight: 600; letter-spacing: .16em; }
 .contact-socials > a > svg:last-child { color: var(--gold); }
 .privacy-note { margin-top: 16px; color: #888274; font-size: 9px; line-height: 1.7; }
-.contact-form-wrap { padding: 33px; background: #fff; border: 1px solid var(--line); }
-.form-heading { display: flex; justify-content: space-between; color: #968f80; font-size: 8px; padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid var(--line); }
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 19px 15px; }
-.form-grid label { display: flex; flex-direction: column; gap: 8px; color: #49463d; font-size: 9px; font-weight: 600; }
-.form-grid label > span:not(.optional):not(.phone-input-group):not(.form-label-copy) { color: #a58a58; }
-.form-label-copy { color: #49463d; }
-.form-label-copy .optional { white-space: nowrap; }
-.form-grid .optional { color: #9c9688; font-size: 8px; font-weight: 400; }
-.form-grid input, .form-grid select, .form-grid textarea { width: 100%; min-height: 42px; padding: 10px 11px; border: 1px solid #e3ded3; border-radius: 0; outline: none; color: var(--ink); background: #fff; font-size: 10px; font-weight: 400; transition: border-color .2s, box-shadow .2s; }
-.phone-input-group { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 8px; width: 100%; }
-.phone-input-group > * { min-width: 0; }
-.time-preference { min-width: 0; padding: 0; margin: 0; border: 0; }
-.time-preference legend { padding: 0; margin-bottom: 8px; color: #49463d; font-size: 9px; font-weight: 600; white-space: nowrap; }
-.time-options { display: flex; flex-wrap: wrap; gap: 12px 20px; }
-.time-options label { display: flex; flex-direction: row; align-items: center; gap: 7px; color: var(--muted); font-size: 9px; font-weight: 400; cursor: pointer; }
-.time-options input[type="checkbox"] { width: 14px; min-height: 14px; flex: 0 0 14px; padding: 0; accent-color: var(--gold); }
-.form-grid textarea { min-height: 100px; resize: vertical; line-height: 1.6; }
-.form-grid input::placeholder, .form-grid textarea::placeholder { color: #aaa597; }
-.form-grid input:focus, .form-grid select:focus, .form-grid textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 2px rgb(165 138 88 / 12%); }
-.form-full { grid-column: 1 / -1; }
-.submit-button { margin-top: 20px; }
-.submit-button:disabled { opacity: .65; cursor: wait; }
-.form-status { margin-top: 17px; padding: 13px; border-left: 2px solid var(--gold); background: #f8f6f0; }
-.form-status p { color: #5d594d; font-size: 10px; line-height: 1.6; margin: 0 0 10px; }
-.form-status-success { border-left-color: #687b55; }
-.form-status-error { border-left-color: #9c5147; }
-.form-status-error a { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); font-size: 10px; font-weight: 600; }
+.contact-form-wrap { padding: 18px; background: #fff; border: 1px solid var(--line); }
+.google-form-embed { display: block; width: 100%; height: 2100px; border: 0; background: #fff; }
 .button-outline { min-height: 38px; padding-inline: 13px; color: var(--ink); border-color: var(--line); background: transparent; }
 .button-outline:hover { border-color: var(--gold); }
-.form-footnote { margin: 14px 0 0; color: #999385; font-size: 8px; }
 
 /* Footer */
 .site-footer { color: #f7f5ef; background: #292820; }
@@ -559,8 +533,7 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
   .contact-layout { grid-template-columns: 1fr; gap: 36px; }
   .contact-copy .section-index { margin-bottom: 31px; }
   .contact-form-wrap { padding: 22px 17px; }
-  .form-grid { grid-template-columns: 1fr; gap: 16px; }
-  .form-full { grid-column: auto; }
+  .google-form-embed { height: 2400px; }
   .footer-main { grid-template-columns: 1fr 1fr; gap: 32px 22px; padding-block: 40px 32px; }
   .footer-brand { grid-column: 1 / -1; }
   .footer-contact { grid-column: 1 / -1; }
